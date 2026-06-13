@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+venv_curriculum_learning/
+
+# Checkpoints
+checkpoints/
+
+# Generated images
+generated_images/
+real_images/
+
+# TensorBoard
+runs/
+
+# Model weights
+*.pth
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+data
