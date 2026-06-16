@@ -27,3 +27,5 @@ runs/
 .DS_Store
 
 data
+
+fid_eval
